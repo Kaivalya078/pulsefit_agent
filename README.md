@@ -8,7 +8,7 @@ Built for the Good4Scale take-home: Twilio → speech-to-text → LLM (with func
 
 ## Demo
 
-📹 **[Demo video — click here](https://drive.google.com/YOUR_LINK_HERE)**
+📹 **[Demo video — click here](https://drive.google.com/file/d/1YLToZZiJYyYb_LA69FtZKpYbJJF7T554/view?usp=sharing)**
 
 ---
 
